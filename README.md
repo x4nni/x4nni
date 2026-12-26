@@ -15,7 +15,7 @@ Strudel REPL to create music with code.
 
 Always down to chat about code, games, design, or music so feel free to reach out!
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/your-username)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/xander-flores)
 <!--
 **x4nni/x4nni** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
