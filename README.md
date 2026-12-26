@@ -13,7 +13,7 @@ Strudel REPL to create music with code.
 - I'm part of a band called CRXSH (pronounced "crash")
 - **Hobbies**: Gym, Running, Graphic Design, and Music
 
-Always down to chat about code, games, design, or music—feel free to reach out!
+Always down to chat about code, games, design, or music so feel free to reach out!
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/your-username)
 <!--
