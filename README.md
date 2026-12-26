@@ -8,7 +8,7 @@ Recently, I've been working making small games using engines like Bitsy, Twine, 
 Strudel REPL to create music with code.
 
 #### Fun Facts:
-- I'm the Media & Executive for the Undergraduate Cyber Security Club (UCSC) @ Ualberta
+- I'm the Media & PR Executive for the Undergraduate Cyber Security Club (UCSC) @ Ualberta
 - my favourite web series of all time is Video Game High School (VGHS)
 - I'm part of a band called CRXSH (pronounced "crash")
 - **Hobbies**: Gym, Running, Graphic Design, and Music
